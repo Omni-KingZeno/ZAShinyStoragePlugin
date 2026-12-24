@@ -2,6 +2,8 @@
 This project uses `PKHeX.Core` and PKHeX's `IPlugin` interface to add the ability to view and remove the stored Shiny Pokémon in Legends: ZA save files
 This Repository is owned by [@Omni-KingZeno](https://github.com/Omni-KingZeno)<br>
 
+[<img src="https://canary.discordapp.com/api/guilds/1581074858270523495/widget.png?style=banner2">](https://discord.gg/56cWRKEAX3)
+
 ## Building  
 This project requires an IDE that supports compiling .NET based code, such as Visual Studio 2022, and the [.NET 9.0 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/9.0).
 

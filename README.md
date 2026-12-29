@@ -1,3 +1,7 @@
+# ZAShinyStorage-Plugin
+![License](https://img.shields.io/badge/License-AGPLv3-blue.svg)
+![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/Omni-KingZeno/ZAShinyStoragePlugin/total)
+
 # About  
 This project uses `PKHeX.Core` and PKHeX's `IPlugin` interface to add the ability to view and remove the stored Shiny Pokémon in Legends: ZA save files
 This Repository is owned by [@Omni-KingZeno](https://github.com/Omni-KingZeno)<br>
